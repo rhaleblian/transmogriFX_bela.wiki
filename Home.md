@@ -1,4 +1,4 @@
-## Using TouchOSC with transmogrifx
+## Using TouchOSC as a control surface
 
 Open `etc/touchosc/transmogriFX.touchosc` in TouchOSC Editor
 and send it to TouchOSC running on your device.
